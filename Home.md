@@ -2,7 +2,8 @@
 # Preparing a new release
 ### Versions to check/update
 
-* [Ubuntu LTS](https://www.ubuntu.com/download/desktop)
+* [Vagrant](https://www.vagrantup.com/downloads.html)
+* bento/ubuntu-16.04 Vagrant image (`vagrant box update`)
 * [Virtual Box](https://www.virtualbox.org/wiki/Downloads)
 * [AiiDA packages on PyPI](https://pypi.python.org/pypi?%3Aaction=search&term=aiida&submit=search)
 * QM codes
