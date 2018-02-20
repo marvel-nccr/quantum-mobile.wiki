@@ -1,6 +1,4 @@
-
-# Preparing a new release
-### Versions to check/update
+## Versions to check/update
 
 * [Vagrant](https://www.vagrantup.com/downloads.html)
 * bento/ubuntu-16.04 Vagrant image (`vagrant box update`)
