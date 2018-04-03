@@ -5,7 +5,7 @@
 * [Virtual Box](https://www.virtualbox.org/wiki/Downloads)
 * [AiiDA packages on PyPI](https://pypi.python.org/pypi?%3Aaction=search&term=aiida&submit=search)
 * QM codes
-  * [Quantum Espresso](http://qe-forge.org/gf/project/q-e/frs/?action=FrsReleaseBrowse&frs_package_id=18)
+  * [Quantum Espresso](https://gitlab.com/QEF/q-e/tags)
   * [cp2k](https://sourceforge.net/projects/cp2k/files/precompiled/)
   * [siesta](https://launchpad.net/siesta)
   * [yambo](https://github.com/yambo-code/yambo/releases)
