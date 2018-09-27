@@ -19,4 +19,4 @@
         The VirtualBox kernel modules do not match this version of VirtualBox.
         Executing '/sbin/vboxconfig' may correct this.
 
-    Your OS kernel may have been updated since the installation of VirtualBox. Follow the instructions above in order to recompile the VirtualBox kernel extensions.
+    The kernel of your host OS may have been updated since the installation of VirtualBox. Follow the instructions above in order to recompile the VirtualBox kernel extensions.
