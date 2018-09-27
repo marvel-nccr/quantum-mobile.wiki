@@ -11,6 +11,6 @@
   * [siesta](https://launchpad.net/siesta)
   * [yambo](https://github.com/yambo-code/yambo/releases)
   * [fleur](http://www.flapw.de/pm/index.php?n=FLEUR.Downloads)
-  * [wannier90](http://www.wannier-transport.org/wiki/index.php/Download)
+  * [wannier90](https://github.com/wannier-developers/wannier90/releases)
 * [AiiDA packages on PyPI](https://pypi.python.org/pypi?%3Aaction=search&term=aiida&submit=search)
 * Quantum Mobile itself
