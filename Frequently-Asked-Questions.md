@@ -1,6 +1,5 @@
 ## VirtualBox questions
- 1. How do I set up a shared folder between the VM and my host?  
-    **Answer:** 
+ 1. **How do I set up a shared folder between the VM and my host?**
     1. Stop the VM
     1. Add your folder in Machine => Settings => Shared Folders => Add Folder Icon
     1. tick "Automount"
@@ -8,16 +7,16 @@
 
     **Warning:** Do not *distribute* VM images with enabled shared folders. Since VirtualBox can only share absolute paths on the host machine, users who don't have the particular path you shared will run into errors.
 
- 1. How do I install a recent version of VirtualBox on Ubuntu?  
-    **Answer:** Download corresponding .deb file from [VirtualBox](https://www.virtualbox.org/wiki/Linux_Downloads) and do `sudo dpkg -i <deb-file>`  
+ 1. **How do I install a recent version of VirtualBox on Ubuntu?**  
+    Download corresponding .deb file from [VirtualBox](https://www.virtualbox.org/wiki/Linux_Downloads) and do `sudo dpkg -i <deb-file>`  
     **Warning:** If you want to run VirtualBox on Ubuntu with Secure Boot enabled, you'll have to [sign the VirtualBox kernel extensions](https://askubuntu.com/questions/914997/install-virtualbox-while-keeping-secure-boot)
 
 ## VirtualBox errors
- 1. Running the VM yields `VT-x is disabled in the BIOS for both all CPU modes (VERR_VMX_MSR_ALL_VMX_DISABLED)`  
-  **Solution:** Enable Virtualization Technology (VTx) and Virtualization Technology Directed I/O (VTd) in your BIOS.
- 1. Running the VM used to work fine, but recently you start getting errors `RTR3InitEx failed`
+ 1. **Running the VM yields** `VT-x is disabled in the BIOS for both all CPU modes (VERR_VMX_MSR_ALL_VMX_DISABLED)`  
+    Enable Virtualization Technology (VTx) and Virtualization Technology Directed I/O (VTd) in your BIOS.
+ 1. **Running the VM used to work fine, but recently you start getting errors `RTR3InitEx failed`**
 
         The VirtualBox kernel modules do not match this version of VirtualBox.
         Executing '/sbin/vboxconfig' may correct this.
 
-    **Solution:** Your OS kernel may have been updated since the installation of VirtualBox. Follow the instructions above in order to recompile the VirtualBox kernel extensions.
+    Your OS kernel may have been updated since the installation of VirtualBox. Follow the instructions above in order to recompile the VirtualBox kernel extensions.
