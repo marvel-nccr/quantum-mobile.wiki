@@ -3,7 +3,7 @@
     1. Stop the VM
     1. Add your folder in Machine => Settings => Shared Folders => Add Folder Icon
     1. tick "Automount"
-    1. Reboot. The folder will appear in `/media/sf_<folder_name>`
+    1. Reboot VM. The folder will appear in `/media/sf_<folder_name>`
 
     **Warning:** Do not *distribute* VM images with enabled shared folders. Since VirtualBox can only share absolute paths on the host machine, users who don't have the particular path you shared will run into errors.
 
