@@ -11,15 +11,7 @@
     Download corresponding .deb file from [VirtualBox](https://www.virtualbox.org/wiki/Linux_Downloads) and do `sudo dpkg -i <deb-file>`  
     **Warning:** If you want to run VirtualBox on Ubuntu with Secure Boot enabled, you'll have to [sign the VirtualBox kernel extensions](https://askubuntu.com/questions/914997/install-virtualbox-while-keeping-secure-boot)
 
- 1. **In xcrysden (and other software using OpenGL), menus are hidden behind the 3d canvas.**  
-    Unfortunately, this is an [open VirtualBox issue](https://www.virtualbox.org/ticket/11596#comment:4). Workaround is to disable 3d acceleration:
-    1. stop VM
-    2. Machine => Settings => Display => Untick "Enable 3d acceleration"  
-
- 1. **On macOS hosts, the content of the virtualbox window stays in place when dragging it using the bar.**  
-    Minimize the window and open it again.
-
- 1. **Icons and text are small on high-resolution screens.**  
+ 1. **Icons and text are small on high-resolution screens. How do I enlarge them?**  
     Increase the scale factor in Machine => Settings => Display => Scale Factor
 
 
@@ -32,3 +24,11 @@
         Executing '/sbin/vboxconfig' may correct this.
 
     The kernel of your host OS may have been updated since the installation of VirtualBox. Follow the instructions above in order to recompile the VirtualBox kernel extensions.
+
+ 1. **In xcrysden (and other software using OpenGL), menus are hidden behind the 3d canvas.**  
+    Unfortunately, this is an [open VirtualBox issue](https://www.virtualbox.org/ticket/11596#comment:4). Workaround is to disable 3d acceleration:
+    1. stop VM
+    2. Machine => Settings => Display => Untick "Enable 3d acceleration"  
+
+ 1. **On macOS hosts, the content of the VirtualBox window stays in place when dragging it using the window bar.**  
+    Minimize the window and maximize it again.
