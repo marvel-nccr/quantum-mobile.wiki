@@ -16,6 +16,12 @@
     1. stop VM
     2. Machine => Settings => Display => Untick "Enable 3d acceleration"  
 
+ 1. **On macOS hosts, the content of the virtualbox window stays in place when dragging it using the bar.**  
+    Minimize the window and open it again.
+
+ 1. **Icons and text are small on high-resolution screens.**  
+    Increase the scale factor in Machine => Settings => Display => Scale Factor
+
 
 ## VirtualBox errors
  1. **Running the VM yields** `VT-x is disabled in the BIOS for both all CPU modes (VERR_VMX_MSR_ALL_VMX_DISABLED)`  
