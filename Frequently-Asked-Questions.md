@@ -40,3 +40,6 @@
 
  1. **On Ubuntu hosts, you get an error** `Kernel driver not installed`  
     Stackoverflow has [some help](https://askubuntu.com/questions/920689/how-to-fix-modprobe-vboxdrv-error-in-virtualbox) on this.
+
+ 1. **VM interrupts WiFi connection and asks for password of `vagrant` user**  
+    Password is `vagrant`.
