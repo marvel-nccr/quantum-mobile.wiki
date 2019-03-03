@@ -7,7 +7,7 @@
 * [Virtual Box](https://www.virtualbox.org/wiki/Downloads)
 * QM codes
   * [Quantum Espresso](https://gitlab.com/QEF/q-e/tags)
-  * [cp2k](https://sourceforge.net/projects/cp2k/files/precompiled/)
+  * [cp2k](https://github.com/cp2k/cp2k/releases)
   * [siesta](https://launchpad.net/siesta)
   * [yambo](https://github.com/yambo-code/yambo/releases)
   * [fleur](http://www.flapw.de/pm/index.php?n=FLEUR.Downloads)
