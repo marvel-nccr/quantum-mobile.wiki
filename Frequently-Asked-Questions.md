@@ -14,6 +14,11 @@
  1. **Icons and text are small on high-resolution screens. How do I enlarge them?**  
     Increase the scale factor in Machine => Settings => Display => Scale Factor
 
+ 1. **How to enable Audio?**  
+    1. Stop the VM
+    1. Go to Machine => Settings => Audio
+    1. tick "Enable Audio" and select your desired Audio drive
+    1. Start the VM.
 
 ## VirtualBox errors
 
