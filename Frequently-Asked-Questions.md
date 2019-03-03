@@ -17,7 +17,7 @@
  1. **How to enable Audio?**  
     1. Stop the VM
     1. Go to Machine => Settings => Audio
-    1. tick "Enable Audio" and select your desired Audio drive
+    1. Tick "Enable Audio" and select your desired Audio driver.
     1. Start the VM.
 
 ## VirtualBox errors
