@@ -48,3 +48,8 @@
 
  1. **VM interrupts WiFi connection and asks for password of `vagrant` user**  
     Password is `vagrant`.
+
+ 1. **VM not able to connect to internet on cable connection** 
+    (network icon in bottom right corner shows `ADAPTER NAT 1: cable disconnected`)
+    1. stop VM
+    2. Machine => Settings => Network => Tick "Cable Connected"
