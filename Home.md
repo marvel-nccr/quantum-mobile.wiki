@@ -2,7 +2,7 @@ Welcome to the quantum-mobile wiki!
 
 ## For users
 
- * [[Frequently Asked Questions]]
+ * [[Frequently Asked Questions / Troubleshooting |Frequently Asked Questions]]
 
 ## For teachers / developers
 
