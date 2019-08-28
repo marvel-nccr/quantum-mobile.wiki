@@ -20,7 +20,7 @@
     1. Tick "Enable Audio" and select your desired Audio driver.
     1. Start the VM.
 
-## VirtualBox errors
+## VirtualBox errors at startup
 
  1. **Running the VM yields an error** `VMDK: Compressed image is corrupted`  
     Your image file is corrupted - try downloading it again.  
@@ -28,12 +28,19 @@
 
  1. **Running the VM yields** `VT-x is disabled in the BIOS for both all CPU modes (VERR_VMX_MSR_ALL_VMX_DISABLED)`  
     Enable Virtualization Technology (VTx) and Virtualization Technology Directed I/O (VTd) in your BIOS.
+
  1. **Running the VM used to work fine, but recently you start getting errors `RTR3InitEx failed`**
 
         The VirtualBox kernel modules do not match this version of VirtualBox.
         Executing '/sbin/vboxconfig' may correct this.
 
     The kernel of your host OS may have been updated since the installation of VirtualBox. Follow the instructions above in order to recompile the VirtualBox kernel extensions.
+
+ 1. **On Ubuntu hosts, you get an error** `Kernel driver not installed`  
+    Stackoverflow has [some help](https://askubuntu.com/questions/920689/how-to-fix-modprobe-vboxdrv-error-in-virtualbox) on this.
+
+
+## VirtualBox issues at runtime (performance, graphics, ...)
 
  1. **In xcrysden (and other software using OpenGL), menus are hidden behind the 3d canvas.**  
     Unfortunately, this is an [open VirtualBox issue](https://www.virtualbox.org/ticket/11596#comment:4). Workaround is to disable 3d acceleration:
@@ -43,9 +50,10 @@
  1. **On macOS hosts, the content of the VirtualBox window stays in place when dragging it using the window bar.**  
     Minimize the window and maximize it again.
 
- 1. **On Ubuntu hosts, you get an error** `Kernel driver not installed`  
-    Stackoverflow has [some help](https://askubuntu.com/questions/920689/how-to-fix-modprobe-vboxdrv-error-in-virtualbox) on this.
-
+ 1. **On VirtualBox 6, [graphics becomes super slow after a few minutes](https://jsephler.co.uk/slow-laggy-poor-graphics-performance-linux-guest-virtualbox-6-0/).**  
+    1. stop VM
+    2. Machine => Settings => Display => Graphics Controller => Select "VMSVGA"
+    
  1. **VM interrupts WiFi connection and asks for password of `vagrant` user**  
     Password is `vagrant`.
 
