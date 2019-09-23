@@ -2,8 +2,17 @@
  1. **How do I set up a shared folder between the VM and my host?**
     1. Stop the VM
     1. Add your folder in Machine => Settings => Shared Folders => Add Folder Icon
+    1. Choose "shared" as the "Folder Name" (should be lowercase)
     1. tick "Automount"
     1. Start VM. The folder will appear in `/media/sf_<folder_name>`
+
+    **Note:** For some reason, Automount is broken in QM 19.09 (using VirtualBox 6).
+    You can manually mount the shared folder from within Quantum Mobile using the following commands:
+
+       ```
+       mkdir /home/max/shared
+       sudo mount -t vboxsf -o uid=1001 shared /home/max/shared
+       ```
 
     **Warning:** Do not *distribute* VM images with enabled shared folders. Since VirtualBox can only share absolute paths on the host machine, users who don't have the particular path you shared will run into errors.
 
