@@ -11,7 +11,7 @@
 
        ```
        mkdir /home/max/shared
-       sudo mount -t vboxsf -o uid=1001 shared /home/max/shared
+       sudo mount -t vboxsf -o uid=1001 host /home/max/shared
        ```
 
     **Warning:** Do not *distribute* VM images with enabled shared folders. Since VirtualBox can only share absolute paths on the host machine, users who don't have the particular path you shared will run into errors.
