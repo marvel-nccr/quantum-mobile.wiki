@@ -2,7 +2,7 @@
  1. **How do I set up a shared folder between the VM and my host?**
     1. Stop the VM
     1. Add your folder in Machine => Settings => Shared Folders => Add Folder Icon
-    1. Choose "shared" as the "Folder Name" (should be lowercase)
+    1. Choose "host" as the "Folder Name" (should be lowercase)
     1. tick "Automount"
     1. Start VM. The folder will appear in `/media/sf_<folder_name>`
 
