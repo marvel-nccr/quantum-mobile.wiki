@@ -29,7 +29,7 @@
     1. Tick "Enable Audio" and select your desired Audio driver.
     1. Start the VM.
 
-## VirtualBox errors at startup
+## VirtualBox installation/startup issues
 
  1. **Running the VM yields an error** `VMDK: Compressed image is corrupted`  
     Your image file is corrupted - try downloading it again.  
@@ -47,6 +47,13 @@
 
  1. **On Ubuntu hosts, you get an error** `Kernel driver not installed`  
     Stackoverflow has [some help](https://askubuntu.com/questions/920689/how-to-fix-modprobe-vboxdrv-error-in-virtualbox) on this.
+
+ 1. **Installation fails on macOS High Sierra/Mojave**
+    1. Go to System Preferences => Security & Privacy
+    1. Click the ‘Allow’ button at the bottom. 
+    1. Re-run the installer.
+    
+    [More detailed instructions by Matthew Palmer](https://matthewpalmer.net/blog/2017/12/10/install-virtualbox-mac-high-sierra/index.html).
 
 
 ## VirtualBox issues at runtime (performance, graphics, ...)
