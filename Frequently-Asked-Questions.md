@@ -82,5 +82,6 @@
     2. Machine => Settings => Network => Tick "Cable Connected"
 
 ## Other FAQs
- 1. 
+ 1. **I want to create a custom version of the Quantum Mobile**
+    Follow instructions [here](../How-to-extend-Quantum-Mobile-or-create-a-custom-version)
 
