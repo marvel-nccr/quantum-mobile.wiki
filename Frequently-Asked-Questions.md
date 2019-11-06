@@ -39,6 +39,7 @@
     Enable Virtualization Technology (VTx) and Virtualization Technology Directed I/O (VTd) in your BIOS.
 
  1. **I start the Quantum Mobile, but I only get a black screen**
+
     You probably have VirtualBox version 5. You need VirtualBox 6.x to run Quantum Mobile. Upgrade your VirtualBox and try again.
 
  1. **Running the VM used to work fine, but recently you start getting errors `RTR3InitEx failed`**
