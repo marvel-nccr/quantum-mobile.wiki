@@ -35,6 +35,9 @@
     Your image file is corrupted - try downloading it again.  
     You can verify the integrity of the image by computing its md5 hash (`md5sum <filename>`) and comparing the result to the hash provided on the [release page](https://github.com/marvel-nccr/quantum-mobile/releases).
 
+ 1. **I start the Quantum Mobile, but I only get a black screen**
+    You probably have VirtualBox version 5. You need VirtualBox 6.x to run Quantum Mobile. Upgrade your VirtualBox and try again.
+
  1. **Running the VM yields** `VT-x is disabled in the BIOS for both all CPU modes (VERR_VMX_MSR_ALL_VMX_DISABLED)`  
     Enable Virtualization Technology (VTx) and Virtualization Technology Directed I/O (VTd) in your BIOS.
 
