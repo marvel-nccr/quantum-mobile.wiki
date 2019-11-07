@@ -38,7 +38,7 @@ If you need to install a new simulation code or want to remove components from q
  1. Fork the quantum-mobile GitHub repository
  1. Add/remove roles in the `playbook.yml` file
  1. Adapt `globalconfig.yml`, `EULA.txt` and `README.md` appropriately
- 1. Follow instructions in the README on how to build the VM from scratch
+ 1. Follow the [[Instructions for building Quantum Mobile]] to build your VM from scratch
 
 ## Publishing customized VMs
 
