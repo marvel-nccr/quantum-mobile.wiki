@@ -7,6 +7,7 @@ Welcome to the quantum-mobile wiki!
 ## For teachers / developers
 
  * [[Instructions for building Quantum Mobile]]
+ * [[Customizing Quantum Mobile]]
  * [[Creating and testing roles]]
 
 ## For maintainers
