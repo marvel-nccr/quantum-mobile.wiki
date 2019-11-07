@@ -18,13 +18,15 @@ you can do the following:
 This creates a new OVA file that you can share. 
 You might want to test reimporting it on a different computer to check that it works correctly.
 
-**Note:** Be careful not to put too many things in the VM, to avoid to create a final OVA image that is very big (one of the most common problems of people using Quantum Mobile is missing disk space...). For instance, if you compile a code, remove the source code (unless you need them) and keep only the final executables.
+**Note:** Keep an eye on the size of your VM and the final OVA as there are often users who don't have much disk space to spare.
+When you modify the VM, the disk size of the VM increases automatically as needed but **does not decrease**, i.e. the size of the (extracted) image is determined by the maximum amount of disk used.
+When following the reproducible approach (see below), you can use the `./compact_hd.sh` script to shrink the disk back to the size that is actually needed.
 
 ## Reproducible approach (suggested)
 
- * **PRO**: reproducible & automatic - next time, you can apply the same recipe to a newer version of Quantum Mobile
+ * **PRO**: reusable & automatic - next time, you can apply the same recipe to a newer version of Quantum Mobile
  * **PRO**: easy to decrease size by removing components from Quantum Mobile that you don't need 
- * **PRO**: others can benefit/reuse from your work; your additions might become part of a future Quantum Mobile release
+ * **PRO**: others can benefit from your work; your additions might become part of a future Quantum Mobile release
  * **CON**: need to learn how to work with ansible / vagrant
 
 Quantum Mobile encapsulates components in
@@ -48,4 +50,4 @@ If you do so, we recommend that you:
  * Give your VM a different name to avoid confusion
  * Adapt the EULA appropriately
 
-In all cases, we appreciate if you acknowledge that your custom machine has been adapted from the Quantum Mobile.
+In all cases, we appreciate if you acknowledge that your VM has been adapted from the Quantum Mobile.
