@@ -1,0 +1,51 @@
+There are at least two ways to customize Quantum Mobile in order to fit your needs:
+
+## Manual approach (quick & dirty)
+
+ * **PRO**: quick, no need to learn how to use ansible / vagrant
+ * **CON**: no clear record of changes; you may need to redo this the next time
+
+If you just need minor modifications (e.g. add a PDF to the Desktop / install a simple tool), 
+you can do the following:
+
+ 1. Download the latest version of the Quantum Mobile VirtualBox image
+ 1. Start it and modify according to your needs
+ 1. Create a new image of the modified virtual machine:
+    - Perform a clean shutdown from the Ubuntu menu, wait for the VM window to close
+    - In the main VirtualBox window, select the VM and rename it to a short and specific name
+    - With the VM still selected, go to File => "Export Appliance". Default parameters should be ok but feel free to adapt them to your needs.
+
+This creates a new OVA file that you can share. 
+You might want to test reimporting it on a different computer to check that it works correctly.
+
+**Note:** Be careful not to put too many things in the VM, to avoid to create a final OVA image that is very big (one of the most common problems of people using Quantum Mobile is missing disk space...). For instance, if you compile a code, remove the source code (unless you need them) and keep only the final executables.
+
+## Reproducible approach (suggested)
+
+ * **PRO**: reproducible & automatic - next time, you can apply the same recipe to a newer version of Quantum Mobile
+ * **PRO**: easy to decrease size by removing components from Quantum Mobile that you don't need 
+ * **PRO**: others can benefit/reuse from your work; your additions might become part of a future Quantum Mobile release
+ * **CON**: need to learn how to work with ansible / vagrant
+
+Quantum Mobile encapsulates components in
+[ansible roles](https://docs.ansible.com/ansible/latest/user_guide/playbooks_reuse_roles.html)
+which are selected in the `playbook.yml` file.
+You can choose from our [growing repository of roles](https://galaxy.ansible.com/marvel-nccr) or write your own.
+
+
+If you need to install a new simulation code or want to remove components from quantum mobile:
+ 1. See [[Creating and testing roles]] on how to create an ansible role for your code
+ 1. Fork the quantum-mobile GitHub repository
+ 1. Add/remove roles in the `playbook.yml` file
+ 1. Adapt `globalconfig.yml`, `EULA.txt` and `README.md` appropriately
+ 1. Follow instructions in the README on how to build the VM from scratch
+
+## Publishing customized VMs
+
+You are free to publish customized images of Quantum Mobile, as long as you include with it the original `LICENSE.txt`.
+
+If you do so, we recommend that you:
+ * Give your VM a different name to avoid confusion
+ * Adapt the EULA appropriately
+
+In all cases, we appreciate if you acknowledge that your custom machine has been adapted from the Quantum Mobile.
