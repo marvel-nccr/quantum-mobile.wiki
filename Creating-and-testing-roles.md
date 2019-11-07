@@ -2,6 +2,9 @@
 
 Please use the [ansible role cookiecutter](https://github.com/marvel-nccr/cookiecutter-ansible-role) to template a new role.
 
+**Note:** If you are developing new ansible roles for computational materials science applications and would like to make them easier to find, we'd be happy to host them under the marvel-nccr github organisation - just [drop us a line](mailto:leopold.talirz@gmail.com).
+
+
 # Testing a role
 
 The simplest way to test a role is to 
