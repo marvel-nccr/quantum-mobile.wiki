@@ -81,29 +81,3 @@
     (network icon in bottom right corner shows `ADAPTER NAT 1: cable disconnected`)
     1. stop VM
     2. Machine => Settings => Network => Tick "Cable Connected"
-
-## Other FAQs
- 1. **I want to create a custom version of the Quantum Mobile**
-
-    Follow instructions [here](../How-to-extend-Quantum-Mobile-or-create-a-custom-version)
-
-  1. **I want to share a folder of my computer into the Quantum Mobile** 
-
-     When you start the Quantum Mobile, there are various icons at the bottom right of the VM window;
-     one of these (often the third one) is to setup shared folders.
-     (If the VM is stopped, you can find also these settings in the "Settings" of the Virtual Machine, under the tab "Shared folders"). Right click on it and select `Shared folder settings`. Then:
-
-     - Click on the right on the button with a folder and a + symbol, and setup a new shared folder:
-
-       - in `Folder Path`, select `Other...` and pick a folder on your host computer
-       - on `Folder Name`, pick a name that will be used to refer to this folder in Quantum Mobile - in this example, we use the string `SHARED_FOLDER`
-       - you can select `Auto-mount` and `Make permanent`, if you wish
-       - under `Mount point`, indicate a folder in the VM where you want the folder to appear in Quantum Mobile. Make sure first that an empty folder exists. In this example, we choose `/host-folder`.
-     
-     - Go in Quantum Mobile and check if the folder has been mounted and you see the files from the host machine. If this is not the case, in a terminal run:
-       ```
-       sudo mount -t vboxsf SHARED_FOLDER /host-folder
-       ```
-       (adapt the `Folder Name` and the `Mount point` according to what you selected above).
-     - You should now be able to access files from the host machine. 
-     - **IMPORTANT NOTE**: if you want to [create an OVA to share the modified VM with others](../How-to-extend-Quantum-Mobile-or-create-a-custom-version), remember to unmount the folder and remove them from the VM shared folder settings, otherwise these will be exported in the OVA for all other users.
