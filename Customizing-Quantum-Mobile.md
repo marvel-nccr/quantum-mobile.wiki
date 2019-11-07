@@ -18,9 +18,8 @@ you can do the following:
 This creates a new OVA file that you can share. 
 You might want to test reimporting it on a different computer to check that it works correctly.
 
-**Note:** Keep an eye on the size of your VM and the final OVA as there are often users who don't have much disk space to spare.
-When you modify the VM, the disk size of the VM increases automatically as needed but **does not decrease**, i.e. the size of the (extracted) image is determined by the maximum amount of disk used.
-When following the reproducible approach (see below), you can use the `./compact_hd.sh` script to shrink the disk back to the size that is actually needed.
+**Note:** We suggest you keep an eye on the size of your VM and the final OVA image as there are often users who don't have much disk space to spare.
+When you modify the VM, the size of the (virtual) disk increases automatically as needed but it may **not shrink when you delete files**. When following the reproducible approach (see below), you can use the `./compact_hd.sh` script to shrink the disk back to the size that is actually needed, which can dramatically reduce image size.
 
 ## Reproducible approach (suggested)
 
