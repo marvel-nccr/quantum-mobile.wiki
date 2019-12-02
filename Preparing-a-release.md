@@ -2,8 +2,8 @@
 
 
 * [Vagrant](https://www.vagrantup.com/downloads.html)
-* [bento/ubuntu-18.04](https://app.vagrantup.com/bento/boxes/ubuntu-18.04) Vagrant image (`vagrant box update`)
 * Vagrant [vbguest plugin](https://github.com/dotless-de/vagrant-vbguest) (`vagrant plugin update`)
+* [bento/ubuntu-18.04](https://app.vagrantup.com/bento/boxes/ubuntu-18.04) Vagrant image (`vagrant box update`)
 * [Virtual Box](https://www.virtualbox.org/wiki/Downloads)
 * QM codes
   * [Quantum Espresso](https://gitlab.com/QEF/q-e/tags)
