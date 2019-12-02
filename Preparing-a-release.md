@@ -8,7 +8,7 @@
 * QM codes
   * [Quantum Espresso](https://gitlab.com/QEF/q-e/tags)
   * [cp2k](https://github.com/cp2k/cp2k/releases)
-  * [siesta](https://launchpad.net/siesta)
+  * [siesta](https://gitlab.com/siesta-project/siesta/-/releases)
   * [yambo](https://github.com/yambo-code/yambo/releases)
   * [fleur](https://www.flapw.de/site/downloads/)
   * [wannier90](https://github.com/wannier-developers/wannier90/releases)
