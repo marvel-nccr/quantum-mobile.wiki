@@ -1,6 +1,5 @@
 ## Versions to check/update
 
-
 * [Vagrant](https://www.vagrantup.com/downloads.html)
 * Vagrant [vbguest plugin](https://github.com/dotless-de/vagrant-vbguest) (`vagrant plugin update`)
 * [bento/ubuntu-18.04](https://app.vagrantup.com/bento/boxes/ubuntu-18.04) Vagrant image (`vagrant box update`)
@@ -14,3 +13,10 @@
   * [wannier90](https://github.com/wannier-developers/wannier90/releases)
 * [AiiDA packages on PyPI](https://pypi.python.org/pypi?%3Aaction=search&term=aiida&submit=search)
 * Quantum Mobile itself
+
+## Steps after the VM build 
+
+All items listed here are candidates for automation.
+
+* Possibly restart the VM if you are not logged in (on still cannot log in once logged out ...)
+* Doubleclick on the Desktop symbols to show the icons
