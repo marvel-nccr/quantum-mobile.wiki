@@ -39,8 +39,8 @@ All items listed here are candidates for automation.
 * `./compact_hd.sh`
 * `./create_image.sh`
 * upload to object store
-  * `openstack object create marvel-vms quantum_mobile_<version>.ova`
   * `openstack object create marvel-vms INSTALL_<version>.txt`
+  * `openstack object create marvel-vms quantum_mobile_<version>.ova`
 * Prepare release:
   * update `CHANGELOG.md`
   * Commit changes of quantum-mobile repository to `develop` branch
