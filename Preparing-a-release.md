@@ -46,4 +46,5 @@ All items listed here are candidates for automation.
   * Commit changes of quantum-mobile repository to `develop` branch
   * merge into `master`
   * `git tag 19.12.0RC1 && git push --tags`
-  * [draft new release](https://github.com/marvel-nccr/quantum-mobile/releases/new), copying content of `INSTALL_...` file
+  * [draft new release](https://github.com/marvel-nccr/quantum-mobile/releases/new), copying content of `INSTALL_...` file and `CHANGELOG.md`
+  * replace URL to object store by [bit.ly](bit.ly) shortlink
