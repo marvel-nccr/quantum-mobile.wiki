@@ -24,5 +24,8 @@ All items listed here are candidates for automation.
 * clear bash history: `cat /dev/null > ~/.bash_history && history -c && exit`
 * restart VM to clear content of `/tmp`
 * run `ansible-playbook playbook.yml --tags simulationbase,ubuntu_desktop,qm_customizations --extra-vars "clean=true"`
-* run `./compact_hd.sh`
-* run `./create_image.sh`
+* `./compact_hd.sh`
+* `./create_image.sh`
+* upload to object store
+  * `openstack object create marvel-vms quantum_mobile_<version>.ova`
+  * `openstack object create marvel-vms INSTALL_<version>.txt`
