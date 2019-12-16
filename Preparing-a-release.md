@@ -22,3 +22,7 @@ All items listed here are candidates for automation.
 * Possibly restart the VM if you are not logged in (on still cannot log in once logged out ...)
 * Doubleclick on the Desktop symbols to show the icons
 * clear bash history: `cat /dev/null > ~/.bash_history && history -c && exit`
+* restart VM to clear content of `/tmp`
+* run `ansible-playbook playbook.yml --tags simulationbase,ubuntu_desktop,qm_customizations --extra-vars "clean=true"`
+* run `./compact_hd.sh`
+* run `./create_image.sh`
