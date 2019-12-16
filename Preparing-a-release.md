@@ -15,7 +15,19 @@
 * [AiiDA packages on PyPI](https://pypi.python.org/pypi?%3Aaction=search&term=aiida&submit=search)
 * Quantum Mobile itself
 
-## Steps after the VM build 
+## Building the VM
+
+```
+vagrant up
+```
+
+In case the build is interrupted at some point, continue with
+```
+./setup_ansible.sh
+ansible-playbook playbook.yml --tags cp2k,siesta,...
+```
+
+## After building the VM
 
 All items listed here are candidates for automation.
 
