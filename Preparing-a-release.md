@@ -41,3 +41,9 @@ All items listed here are candidates for automation.
 * upload to object store
   * `openstack object create marvel-vms quantum_mobile_<version>.ova`
   * `openstack object create marvel-vms INSTALL_<version>.txt`
+* Prepare release:
+  * Commit changes of quantum-mobile repository to `develop` branch
+  * merge into `master`
+  * `git tag 19.12.0RC1 && git push --tags`
+  * [draft new release](https://github.com/marvel-nccr/quantum-mobile/releases/new), copying content of `INSTALL_...` file
+* [d
