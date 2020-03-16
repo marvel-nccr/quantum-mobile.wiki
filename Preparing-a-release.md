@@ -35,7 +35,7 @@ All items listed here are candidates for automation.
 * Doubleclick on the Desktop symbols to show the icons
 * clear bash history: `cat /dev/null > ~/.bash_history && history -c && exit`
 * restart VM to clear content of `/tmp`
-* run `ansible-playbook playbook.yml --tags simulationbase,ubuntu_desktop,qm_customizations --extra-vars "clean=true"`
+* run `ansible-playbook playbook.yml --tags ubuntu_desktop,qm_customizations --extra-vars "clean=true"`
 * `./compact_hd.sh`
 * `./create_image.sh`
 * upload to object store
