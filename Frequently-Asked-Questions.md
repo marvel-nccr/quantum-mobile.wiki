@@ -32,7 +32,7 @@
 
  1. **How do I manage VirtualBox from the command line (e.g. when running Quantum Mobile on a remote computer)?**
     1. Start VM: ``VBoxManage startvm "Quantum Mobile 20.03.1" --type headless``
-    1. Enter VM: ``ssh -p 2222 max@127.0.0.1`` 
+    1. Enter VM: ``ssh -p 2222 max@127.0.0.1``  
        Note: 2222 is the standard port. Use ``VBoxManage showvminfo "Quantum Mobile 20.03.1" | grep 'Rule'`` to check the port for your VM.
     1. Stop VMn: ``VBoxManage controlvm "Quantum Mobile 20.03.1" acpipowerbutton``
 
