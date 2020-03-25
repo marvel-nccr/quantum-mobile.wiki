@@ -18,7 +18,7 @@
 
  1. **How do I change the keyboard layout from the default (US English keyboard)?**
     1. In the top right corner of your desktop, click on the down arrow to show the settings menu, and then click on the bottom-right icon showing a wrench and a screwdriver. This will open the Ubuntu "Settings" panel.
-    1. On the right list, select "Region & Language"
+    1. On the left list, select "Region & Language"
     1. On the right, under "Input Sources", click on the "+" button.
     1. Click on the three vertical dots to see more choices for the keyboard layout.
     1. Start typing your language or layout name (e.g. "Spanish", "French", ...)
