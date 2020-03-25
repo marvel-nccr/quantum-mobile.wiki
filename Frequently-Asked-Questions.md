@@ -16,6 +16,16 @@
 
     **Warning:** Do not *distribute* VM images with enabled shared folders. Since VirtualBox can only share absolute paths on the host machine, users who don't have the particular path you shared will run into errors.
 
+ 1. **How do I change the keyboard layout from the default (US English keyboard)?**
+    1. In the top right corner, click on the down arrow to show the settings menu, and then click on the bottom-right corner with a wrench and a screwdriver. This will open the Ubuntu "Settings" panel.
+    1. On the right list, select "Region & Language"
+    1. On the right, under "Input Sources", click on the "+" button.
+    1. Click on the three vertical dots to see more choices for the keyboard layout.
+    1. Start typing your language or layout name (e.g. "Spanish", "French", ...)
+    1. If the keyboard layout still does not show up, click on "Other". Now you should see a full list of layouts that match what you wrote.
+    1. Select the layout you want (often there are various variants depending on how you want to manage special symbols, accented letters, etc.). Then click on the green button "Add" that will appear at the top-right of the "Add an Input Source" window.
+    1. Now you can choose the layout via the small menu on the top right of your desktop (it should show 'en' currently, for the default English US layout). If you prefer, you can remove any other input source from the list and only keep the one you want to use. 
+
  1. **How do I install a recent version of VirtualBox on Ubuntu?**  
     Download corresponding .deb file from [VirtualBox](https://www.virtualbox.org/wiki/Linux_Downloads) and do `sudo dpkg -i <deb-file>`  
     **Warning:** If you want to run VirtualBox on Ubuntu with Secure Boot enabled, you'll have to [sign the VirtualBox kernel extensions](https://askubuntu.com/questions/914997/install-virtualbox-while-keeping-secure-boot)
