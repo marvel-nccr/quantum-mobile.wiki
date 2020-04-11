@@ -70,7 +70,7 @@
  1. **On Ubuntu hosts, you get an error** `Kernel driver not installed`  
     Stackoverflow has [some help](https://askubuntu.com/questions/920689/how-to-fix-modprobe-vboxdrv-error-in-virtualbox) on this.
 
- 1. **Installation fails on macOS High Sierra/Mojave**
+ 1. **Installation of VirtualBox fails on macOS High Sierra/Mojave**
     1. Go to System Preferences => Security & Privacy
     1. Click the ‘Allow’ button at the bottom. 
     1. Re-run the installer.
