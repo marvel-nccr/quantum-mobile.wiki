@@ -6,14 +6,6 @@
     1. tick "Automount"
     1. Start VM. The folder will appear in `/media/sf_<folder_name>`
 
-    **Note:** For some reason, Automount is broken in QM 19.09 (using VirtualBox 6).
-    You can manually mount the shared folder from within Quantum Mobile using the following commands:
-
-       ```
-       mkdir /home/max/shared
-       sudo mount -t vboxsf -o uid=1001 host /home/max/shared
-       ```
-
     **Warning:** Do not *distribute* VM images with enabled shared folders. Since VirtualBox can only share absolute paths on the host machine, users who don't have the particular path you shared will run into errors.
 
  1. **How do I change the keyboard layout from the default (US English keyboard)?**
