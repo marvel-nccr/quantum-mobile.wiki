@@ -41,6 +41,10 @@
 
 ## VirtualBox installation/startup issues
 
+ 1. **Importing the VM results in an error** `NS_ERROR_INVALID_ARG (0x80070057)`  
+    This [may indicate that your hard disk is full](https://www.virtualbox.org/ticket/18343).
+    Do you have enough disk space to accommodate both the Quantum Mobile image *and* the extracted image (sizes reported in the installation instructions of the release)?
+
  1. **Running the VM yields an error** `VMDK: Compressed image is corrupted`  
     Your image file is corrupted - try downloading it again.  
     You can verify the integrity of the image by computing its md5 hash (`md5sum <filename>`) and comparing the result to the hash provided on the [release page](https://github.com/marvel-nccr/quantum-mobile/releases).
