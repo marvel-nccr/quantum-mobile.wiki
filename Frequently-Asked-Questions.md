@@ -42,11 +42,11 @@
 ## VirtualBox installation/startup issues
 
  1. **Downloading over an instable network**  
-    If your network connection is unstable or very slow and you are unable to downlowd the Quantum Mobile image in one go, consider using a download manager that can resume downloads, [such as the `curl` / `wget` command line utilities](https://superuser.com/a/529951/345438).
+    If your network connection is unstable or very slow and you are unable to download the Quantum Mobile image in one go, consider using a download manager that can resume downloads, [such as the `curl` / `wget` command line utilities](https://superuser.com/a/529951/345438).
 
  1. **Importing the VM results in an error** `NS_ERROR_INVALID_ARG (0x80070057)`  
     This [may indicate that your hard disk is full](https://www.virtualbox.org/ticket/18343).
-    Do you have enough disk space to accommodate both the Quantum Mobile image *and* the extracted image (sizes reported in the installation instructions of the release)?
+    Do you have enough disk space to accommodate both the Quantum Mobile image *and* the extracted image (sizes reported in the [installation instructions of the release]((https://github.com/marvel-nccr/quantum-mobile/releases)))?
 
  1. **Running the VM yields an error** `VMDK: Compressed image is corrupted`  
     Your image file is corrupted - try downloading it again.  
