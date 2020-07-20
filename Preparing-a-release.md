@@ -8,7 +8,7 @@
   * [Quantum Espresso](https://gitlab.com/QEF/q-e/tags)
   * [cp2k](https://github.com/cp2k/cp2k/releases)
   * [siesta](https://gitlab.com/siesta-project/siesta/-/releases)
-  * [yambo](https://github.com/yambo-code/yambo/releases)
+  * [yambo](https://github.com/yambo-code/yambo/wiki/Releases-(tar.gz-format))
   * [fleur](https://www.flapw.de/master/downloads/)
   * [wannier90](https://github.com/wannier-developers/wannier90/releases)
   * [bigdft](https://gitlab.com/l_sim/bigdft-suite/-/releases)
