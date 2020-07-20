@@ -11,7 +11,7 @@
   * [yambo](https://github.com/yambo-code/yambo/releases)
   * [fleur](https://www.flapw.de/master/downloads/)
   * [wannier90](https://github.com/wannier-developers/wannier90/releases)
-  * [bigdft](https://launchpad.net/bigdft)
+  * [bigdft](https://gitlab.com/l_sim/bigdft-suite/-/releases)
 * [AiiDA packages on PyPI](https://pypi.python.org/pypi?%3Aaction=search&term=aiida&submit=search)
 * Quantum Mobile itself
 
