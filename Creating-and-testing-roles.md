@@ -1,3 +1,5 @@
+**IMPORTANT**: This documentation is now deprecated in favour of: https://quantum-mobile.readthedocs.io/en/latest/developers/roles.html
+
 # Creating a new role
 
 Please use the [ansible role cookiecutter](https://github.com/marvel-nccr/cookiecutter-ansible-role) to template a new role.
