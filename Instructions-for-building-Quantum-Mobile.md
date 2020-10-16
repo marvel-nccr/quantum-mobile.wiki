@@ -1,3 +1,5 @@
+**IMPORTANT**: This documentation is now deprecated in favour of: https://quantum-mobile.readthedocs.io/en/latest/developers/build-vagrant.html
+
 ## MacOS / Linux
 
 Follow instructions in [README](https://github.com/marvel-nccr/quantum-mobile/blob/master/README.md#build-it-from-scratch).
