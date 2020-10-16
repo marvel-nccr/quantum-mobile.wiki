@@ -1,3 +1,5 @@
+IMPORTANT: This documentation is now deprecated in favour of: https://quantum-mobile.readthedocs.io/en/latest/users/faq.html
+
 ## VirtualBox How To
  1. **How do I set up a shared folder between the VM and my host?**
     1. Stop the VM
